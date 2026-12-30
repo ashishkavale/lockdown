@@ -17,5 +17,3 @@ jobs:
     steps: 
       - name: version of python, docker, etc.
         run: docker --version && python --version 
-    
-      - background: 
