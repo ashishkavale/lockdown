@@ -1,0 +1,20 @@
+name: Project
+on: create
+jobs:
+  induction:
+    runs-on: ubuntu-latest
+    steps:
+      - name: new employee introduction
+        run: echo "new employee intro done" 
+  dock:
+    runs-on: ubuntu-latest
+    steps:
+      - name: documentation
+        run: echo "Document submission done" 
+  ID activation:
+    runs-on: ubuntu-latest
+    steps:
+      - name: ID activation
+        run: echo "ID activation done"
+        
+
