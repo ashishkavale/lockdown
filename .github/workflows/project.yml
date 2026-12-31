@@ -1,6 +1,8 @@
 name: Project
 on:
-  delete: 
+  push:
+    branches:
+      - master
 jobs:
   induction:
     runs-on: ubuntu-latest
